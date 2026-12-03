@@ -17,7 +17,7 @@ Based in Gyeonggi, South Korea. I design and implement with AI coding tools and 
 
 ## What I am doing now
 
-- Software developer at an orthopedic hospital in Korea since 2026.11: hospital workflow automation software (inventory management, EMR integration).
+- Software developer at an orthopedic hospital in Korea since 2026.11: clinical-record automation software (Windows, EMR integration) that turns consultation recordings into AI-drafted chart notes.
 - [Studio Noah](https://studionoah.vercel.app), my one-person product studio since 2026.11: MVP builds and workflow automation for clients.
 - Independent research consultant on WorldQuant BRAIN: 128 alphas submitted in 9 regions (2026.06 to 2026.10). Median Sharpe 2.29, in-sample figures.
 - Toss Apps-in-Toss mini-app 오를까, a daily gasoline price vote, live since 2026.08.
