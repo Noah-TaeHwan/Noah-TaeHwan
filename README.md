@@ -74,3 +74,4 @@ Service operations and PM roles (2019 to 2020). Founded three businesses: Mongle
 
 - LinkedIn: [noah-taehwan](https://www.linkedin.com/in/noah-taehwan/)
 - Substack: [taehwannoah.substack.com](https://taehwannoah.substack.com/)
+- Project work (MVP builds, workflow automation): [Studio Noah](https://studionoah.vercel.app), inquiry form on the site
