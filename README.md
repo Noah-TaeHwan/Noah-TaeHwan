@@ -19,7 +19,7 @@ Based in Gyeonggi, South Korea. I design and implement with AI coding tools and 
 
 - Software developer at an orthopedic hospital in Korea since 2026.11: clinical-record automation software (Windows, EMR integration) that turns consultation recordings into AI-drafted chart notes.
 - [Studio Noah](https://studionoah.vercel.app), my one-person product studio since 2026.11: MVP builds and workflow automation for clients.
-- Independent research consultant on WorldQuant BRAIN: 128 alphas submitted in 9 regions (2026.06 to 2026.10). Median Sharpe 2.29, in-sample figures.
+- Independent research consultant on WorldQuant BRAIN: 250 alphas submitted in 9 regions (2026.06 to 2026.12; 244 active). Median Sharpe 2.75, in-sample figures.
 - Toss Apps-in-Toss mini-app 오를까, a daily gasoline price vote, live since 2026.08.
 - An evidence-first research app that answers questions about listed companies from filings (private, in development).
 
@@ -43,7 +43,7 @@ Based in Gyeonggi, South Korea. I design and implement with AI coding tools and 
 | **[loopuccino](https://github.com/Noah-TaeHwan/loopuccino)** | CLI that checks whether an AI coding session's handoff notes are complete enough to resume. [PyPI](https://pypi.org/project/loopuccino/) | Release 0.10.0, standard library only |
 | **[NONGGOO](https://github.com/Noah-TaeHwan/nonggoo)** | Basketball match platform built with a partner, 2025.07 to 2026.07. I built the web and mobile apps. [Live web](https://nonggoo-mvp.vercel.app/) · App Store · Google Play (Capacitor-based app) | 229 of 234 closed PRs merged |
 
-AI coding tools wrote much of the code in these repositories. Scope, decisions and verification are mine. As of October 2026, 7 public GitHub repositories have a passing recent CI run.
+AI coding tools wrote much of the code in these repositories. Scope, decisions and verification are mine. As of December 2026, 7 public GitHub repositories have a passing recent CI run.
 
 ## Writing
 
@@ -64,7 +64,7 @@ AI coding tools wrote much of the code in these repositories. Scope, decisions a
 | WorldQuant BRAIN, Genius Gold | 2026 Q3 |
 | EO VC SPRINT 9, completed | 2025 |
 | 코멘토 「퀀트 운용 직무 체험」, completed | 2026.08 to 2026.09 |
-| 이스트소프트 이스트캠프 AI 퀀트 4기 (K-Digital Training, 800 hours), completed | 2026.06 to 2026.11 |
+| 이스트소프트 이스트캠프 AI 퀀트 4기 (K-Digital Training, 800 hours), completed, top graduate (최우수 수료생) | 2026.06 to 2026.11 |
 
 ## Background
 
